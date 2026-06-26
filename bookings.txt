@@ -1,0 +1,16 @@
+PNR:4534 | IndiaOne Air | New Delhi-Mumbai | Premium Economy | 11871.72
+PNR:3622 | Air India | Mumbai-New Delhi | Economy | 21655.20
+PNR:7730 | Air India | New Delhi-Mumbai | First | 33648.30
+PNR:3030 | SpiceJet | Port Blair-New Delhi | Premium Economy | 43331.19
+1582|Shubham|18|4444444444|Shubham@gmai.com|Alliance Air|Mumbai-Patna|Premium Economy|2|12095.16|20-12-2025
+2526|Shubham|23|345567456456|sdgfv @gmial.com|Fly91|Mumbai-Chennai|Business|2|19431.72|20-12-20253150|NAVEEN RANJAN GUPTA|19|9898989898|naveenranjan@gmail.com|IndiGo|New Delhi-Bengaluru|Business|5|43774.50|11-04-2026
+1640|Ramu|19|9999999999|ramu@gmail.com|IndiGo|New Delhi-Pune|Business|2|17449.74|11-04-2026
+2528|Nishant|20|9898989898|nishant@gmail.com|Air India|Chennai-Mumbai|Business|5|50831.55|11-04-2026
+2916|Nikhil|22|8787878787|nikhil@gmail.com|Air India|New Delhi-Pune|First|6|85068.91|11-04-2026
+8031|Nidhi|18|8686868686|nidhi@gmail.com|IndiGo|Pune-Hyderabad|Economy|1|5133.45|11-04-2026
+1989|Navdeep|34|9898797656|navdeep@gmail.com|Air India|New Delhi-Pune|Business|8|80572.80|13-04-2026
+1451|NISHA|23|9494949494|nisha@gmail.com|Vistara|Chennai-Kochi|Business|12|117671.41|13-04-2026
+5120|SHUDHANSHU|17|8989983|shudhanshu@gmail.com|Fly91|Pune-Hyderabad|Business|2|19870.62|04-05-2026
+5156|Mohit|23|8988474749|mohit@gmail.com|Vistara|Mumbai-Bengaluru|Economy|1|4254.60|04-05-2026
+6655|shukla|23|8760889797|shukla@gmail.com|IndiGo|Mumbai-Pune|Premium Economy|3|18720.45|11-05-2026
+5367|Archana Gupta|25|846474667|archanagupta003@gmail.com|IndiaOne Air|Kochi-Patna|Economy|7|33192.60|17-06-2026

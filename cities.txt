@@ -1,0 +1,25 @@
+Delhi,New Delhi
+Maharashtra,Mumbai
+Maharashtra,Pune
+Karnataka,Bengaluru
+Tamil Nadu,Chennai
+Telangana,Hyderabad
+West Bengal,Kolkata
+Kerala,Kochi
+Rajasthan,Jaipur
+Gujarat,Ahmedabad
+Uttar Pradesh,Lucknow
+Assam,Guwahati
+Bihar,Patna
+Goa,Dabolim
+Punjab,Amritsar
+Odisha,Bhubaneswar
+Madhya Pradesh,Indore
+Jharkhand,Ranchi
+Chhattisgarh,Raipur
+Uttarakhand,Dehradun
+Jammu and Kashmir,Srinagar
+Tripura,Agartala
+Manipur,Imphal
+Meghalaya,Shillong
+Andaman and Nicobar Islands,Port Blair
